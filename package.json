@@ -1,0 +1,33 @@
+{
+  "name": "expressapp",
+  "version": "1.0.0",
+  "description": "An Express Application for testing Express js 5's new features",
+  "keywords": [
+    "script"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "Kadiramin@msn.com"
+  },
+  "license": "MIT",
+  "author": "Kadir Amin <kadiramin@msn.com>",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "test debug",
+    "start":"nodemon ./bin/www"
+
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "date-fns": "^4.1.0",
+    "debug": "^4.4.3",
+    "express": "^5.2.1",
+    "http-errors": "^2.0.1",
+    "morgan": "^1.10.1",
+    "uuid": "^13.0.0"
+  }
+}
