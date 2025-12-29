@@ -1,8 +1,6 @@
-20251229	18:48:23	5e5317b6-e00e-4af5-8d63-5f410adb4b80	GET	undefined	/favicon.ico
-20251229	18:49:11	9199f382-1120-4f80-83f4-bd2ffeaa40be	GET	undefined	/three
-20251229	19:51:38	5e19c662-fdbd-4e01-8d5b-7a7c5f448735	GET	undefined	/favicon.ico
-20251229	19:59:03	10e4441a-013b-4ad8-8ba8-06481a1a127c	GET	undefined	/new
-20251229	19:59:06	047b59f8-f919-460d-880e-aadca423d747	GET	undefined	/new
-20251229	20:00:44	8f1a3d17-a0de-460f-a734-393a88288be7	GET	undefined	/new
-20251229	20:00:51	1d86e6ba-bf58-469e-8daa-d383e17ed684	GET	undefined	/new
-20251229	20:01:17	d1eb4345-25c2-458d-ae65-afceeba377ef	GET	undefined	/favicon.ico
+20251229	20:32:07	d3b32245-dcbb-4bee-84b9-0ab5eae970e8	GET	no-origin	/favicon.ico
+20251229	20:33:52	6a04d5f1-a8a9-4c35-9ed7-7fb958cd93f2	GET	no-origin	/hell
+20251229	20:34:03	e1bc49b2-3940-4854-a2f9-68605f5217a1	GET	no-origin	/hello
+20251229	20:34:33	15f3e5c3-b680-4b9e-b538-e6e1954790b9	GET|no-origin|/hello
+20251229	20:55:35	cb5c1baa-63ed-4b2b-a5e4-37807f2e2bca	GET|no-origin|/.well-known/appspecific/com.chrome.devtools.json
+20251229	20:56:12	d688f363-a9d7-4588-b4b1-a8d20e6e4f65	GET|no-origin|/.well-known/appspecific/com.chrome.devtools.json

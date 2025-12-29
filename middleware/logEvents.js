@@ -1,31 +1,38 @@
 import { format } from 'date-fns';
 import { v4 as uuidv4 } from 'uuid';
 import * as fsPromises from 'node:fs/promises';
-import fs from 'node:fs'; 
-import path from 'path';
+import path from 'node:path';
 
-
-const __dirname = import.meta.dirname; 
-
-const logEvents = async (message, logName) => {
-   
+export const logEvents = async (message, logName) => {
     const dateTime = `${format(new Date(), 'yyyyMMdd\tHH:mm:ss')}`;
-    
     const logItem = `${dateTime}\t${uuidv4()}\t${message}\n`;
+    
+   
+    const logDir = path.join(process.cwd(), 'logs');
 
     try {
-        const logDir = path.join(__dirname, '..', 'logs');
+       
+        await fsPromises.mkdir(logDir, { recursive: true });
         
-      
-        if (!fs.existsSync(logDir)) {
-            await fsPromises.mkdir(logDir, { recursive: true });
-        }
+       
+        const filePath = path.join(logDir, logName);
+        await fsPromises.appendFile(filePath, logItem);
         
-        
-        await fsPromises.appendFile(path.join(logDir, logName), logItem);
+       
     } catch (e) {
-        console.error("Logging Error:", e);
+      
+        console.error("LOGGING SYSTEM FAILURE:", e.code, e.path, e.message);
     }
 }
 
-export default logEvents;
+export const logger = async (req, res, next) => {
+    try {
+        const origin = req.get('origin') || 'no-origin';
+        
+        await logEvents(`${req.method}|${origin}|${req.originalUrl}`, 'request-logs.txt');
+        console.info(`${req.method}\t ${req.originalUrl}`);
+        next();
+    } catch (err) {
+        next(err);
+    }
+}
