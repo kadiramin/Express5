@@ -2,6 +2,7 @@
 import createError from 'http-errors';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import {logEvents} from './logEvents.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -11,6 +12,7 @@ export const notFoundHandler = (req, res, next) => {
 };
 
 export const globalErrorHandler = (err, req, res, next) => {
+  logEvents(`${err.name}:${err.message}`, 'logs.txt')
   const status = err.status || 500;
   res.status(status);
 
@@ -22,7 +24,8 @@ export const globalErrorHandler = (err, req, res, next) => {
   } else {
     res.sendFile(errorPage, (error) => {
       if (error) {
-        res.send('<h1>500 Internal Server Error</h1><p>Something went wrong.</p>');
+        let eMsg = `<h1>500 Internal Server Error</h1><p>¯\\_(ツ)\_/¯ Page not found.</p>`;
+        res.send(eMsg);
       }
     });
   }

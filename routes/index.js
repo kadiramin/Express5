@@ -17,8 +17,17 @@ router.get(/^\/three(\.html)?$/, function(req, res) {
   res.redirect(301,'two');
 });
 
-router.get('/*splat', function(req, res) {
-  res.status(404).render('404');
+router.all('/*splat', function(req, res) {
+  res.status(404);
+  if(res.accepts('html')){
+    res.render('404');
+  }else if(req.accepts('json')){
+    res.json({error: "404 ¯\\_(ツ)\_/¯ Not Found"})  
+
+  }else{
+    res.type('txt').send("404 ¯\\_(ツ)\_/¯ Not Found")
+  }
+
 });
 
 export default router;

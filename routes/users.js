@@ -12,7 +12,7 @@ router.get('/two', function(req, res, next) {
 
 
 
-router.get('/*splat', function(req, res) {
+router.all('/*splat', function(req, res) {
    res.send('respond with a resource');
 });
 

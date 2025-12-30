@@ -1,6 +1,3 @@
-20251229	20:32:07	d3b32245-dcbb-4bee-84b9-0ab5eae970e8	GET	no-origin	/favicon.ico
-20251229	20:33:52	6a04d5f1-a8a9-4c35-9ed7-7fb958cd93f2	GET	no-origin	/hell
-20251229	20:34:03	e1bc49b2-3940-4854-a2f9-68605f5217a1	GET	no-origin	/hello
-20251229	20:34:33	15f3e5c3-b680-4b9e-b538-e6e1954790b9	GET|no-origin|/hello
-20251229	20:55:35	cb5c1baa-63ed-4b2b-a5e4-37807f2e2bca	GET|no-origin|/.well-known/appspecific/com.chrome.devtools.json
-20251229	20:56:12	d688f363-a9d7-4588-b4b1-a8d20e6e4f65	GET|no-origin|/.well-known/appspecific/com.chrome.devtools.json
+
+20251229	21:59:04	449ce305-cd1b-4a0f-a74f-9a83052b5f6f	GET|no-origin|/file
+20251229	21:59:11	e6dcb551-b5c5-48b8-acee-7b9d2f5c6c76	GET|no-origin|/file.json
